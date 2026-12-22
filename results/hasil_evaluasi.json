@@ -1,0 +1,170 @@
+{
+ "n": 280,
+ "dup": 0,
+ "split": [
+  196,
+  28,
+  56
+ ],
+ "validasi": [
+  {
+   "model": "svm",
+   "param": 0.1,
+   "val_f1": 1.0
+  },
+  {
+   "model": "svm",
+   "param": 0.5,
+   "val_f1": 1.0
+  },
+  {
+   "model": "svm",
+   "param": 1.0,
+   "val_f1": 1.0
+  },
+  {
+   "model": "nb",
+   "param": 0.1,
+   "val_f1": 0.619
+  },
+  {
+   "model": "nb",
+   "param": 0.5,
+   "val_f1": 1.0
+  },
+  {
+   "model": "nb",
+   "param": 1.0,
+   "val_f1": 1.0
+  }
+ ],
+ "pilih": {
+  "model": "svm",
+  "param": 0.1,
+  "val_f1": 1.0
+ },
+ "test": {
+  "svm": {
+   "f1": 0.7524,
+   "acc": 0.7857
+  },
+  "nb": {
+   "f1": 0.6286,
+   "acc": 0.7143
+  }
+ },
+ "v1": {
+  "test_f1": 0.7524,
+  "sulit_f1": 0.6667,
+  "sulit_benar": 10,
+  "fitur": 265
+ },
+ "cm": [
+  [
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   8,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   8,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   8,
+   0,
+   0
+  ],
+  [
+   4,
+   0,
+   4,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   4
+  ]
+ ],
+ "v2": {
+  "test_f1": 0.7524,
+  "sulit_f1": 0.8524,
+  "sulit_benar": 12,
+  "fitur": 265
+ },
+ "labels": [
+  "tanya_administrasi",
+  "tanya_beasiswa",
+  "tanya_dosen",
+  "tanya_jadwal",
+  "tanya_krs",
+  "tanya_lainnya",
+  "tanya_nilai"
+ ],
+ "kasus": [
+  {
+   "teks": "cek ipk dmn",
+   "benar": "tanya_nilai",
+   "v1": "tanya_lainnya",
+   "v2": "tanya_lainnya"
+  },
+  {
+   "teks": "jdwl uas kpn",
+   "benar": "tanya_jadwal",
+   "v1": "tanya_nilai",
+   "v2": "tanya_jadwal"
+  },
+  {
+   "teks": "syarat bsw apa aja",
+   "benar": "tanya_beasiswa",
+   "v1": "tanya_administrasi",
+   "v2": "tanya_beasiswa"
+  },
+  {
+   "teks": "nilai minimal buat beasiswa",
+   "benar": "tanya_beasiswa",
+   "v1": "tanya_nilai",
+   "v2": "tanya_nilai"
+  }
+ ],
+ "n_sulit": 14,
+ "n_fb": 12
+}

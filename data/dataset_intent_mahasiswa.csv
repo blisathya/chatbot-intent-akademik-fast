@@ -1,0 +1,281 @@
+teks,intent,grup
+kapan jadwal kuliah semester ini keluar?,tanya_jadwal,tanya_jadwal-0
+"Pak/Bu, kapan jadwal kuliah semester ini keluar?",tanya_jadwal,tanya_jadwal-0
+"Permisi, mau tanya, kapan jadwal kuliah semester ini keluar",tanya_jadwal,tanya_jadwal-0
+"Halo admin, kapan jadwal kuliah semester ini keluar ya?",tanya_jadwal,tanya_jadwal-0
+jam berapa kelas algoritma dimulai?,tanya_jadwal,tanya_jadwal-1
+"Pak/Bu, jam berapa kelas algoritma dimulai?",tanya_jadwal,tanya_jadwal-1
+"Permisi, mau tanya, jam berapa kelas algoritma dimulai",tanya_jadwal,tanya_jadwal-1
+"Halo admin, jam berapa kelas algoritma dimulai ya?",tanya_jadwal,tanya_jadwal-1
+di mana melihat jadwal ujian akhir?,tanya_jadwal,tanya_jadwal-2
+"Pak/Bu, di mana melihat jadwal ujian akhir?",tanya_jadwal,tanya_jadwal-2
+"Permisi, mau tanya, di mana melihat jadwal ujian akhir",tanya_jadwal,tanya_jadwal-2
+"Halo admin, di mana melihat jadwal ujian akhir ya?",tanya_jadwal,tanya_jadwal-2
+hari apa praktikum basis data?,tanya_jadwal,tanya_jadwal-3
+"Pak/Bu, hari apa praktikum basis data?",tanya_jadwal,tanya_jadwal-3
+"Permisi, mau tanya, hari apa praktikum basis data",tanya_jadwal,tanya_jadwal-3
+"Halo admin, hari apa praktikum basis data ya?",tanya_jadwal,tanya_jadwal-3
+apakah jadwal UTS sudah ada?,tanya_jadwal,tanya_jadwal-4
+"Pak/Bu, apakah jadwal UTS sudah ada?",tanya_jadwal,tanya_jadwal-4
+"Permisi, mau tanya, apakah jadwal UTS sudah ada",tanya_jadwal,tanya_jadwal-4
+"Halo admin, apakah jadwal UTS sudah ada ya?",tanya_jadwal,tanya_jadwal-4
+kapan perkuliahan semester ganjil dimulai?,tanya_jadwal,tanya_jadwal-5
+"Pak/Bu, kapan perkuliahan semester ganjil dimulai?",tanya_jadwal,tanya_jadwal-5
+"Permisi, mau tanya, kapan perkuliahan semester ganjil dimulai",tanya_jadwal,tanya_jadwal-5
+"Halo admin, kapan perkuliahan semester ganjil dimulai ya?",tanya_jadwal,tanya_jadwal-5
+ruang kelas pemrosesan bahasa alami di mana?,tanya_jadwal,tanya_jadwal-6
+"Pak/Bu, ruang kelas pemrosesan bahasa alami di mana?",tanya_jadwal,tanya_jadwal-6
+"Permisi, mau tanya, ruang kelas pemrosesan bahasa alami di mana",tanya_jadwal,tanya_jadwal-6
+"Halo admin, ruang kelas pemrosesan bahasa alami di mana ya?",tanya_jadwal,tanya_jadwal-6
+jadwal kuliah hari senin apa saja?,tanya_jadwal,tanya_jadwal-7
+"Pak/Bu, jadwal kuliah hari senin apa saja?",tanya_jadwal,tanya_jadwal-7
+"Permisi, mau tanya, jadwal kuliah hari senin apa saja",tanya_jadwal,tanya_jadwal-7
+"Halo admin, jadwal kuliah hari senin apa saja ya?",tanya_jadwal,tanya_jadwal-7
+kapan libur semester dimulai?,tanya_jadwal,tanya_jadwal-8
+"Pak/Bu, kapan libur semester dimulai?",tanya_jadwal,tanya_jadwal-8
+"Permisi, mau tanya, kapan libur semester dimulai",tanya_jadwal,tanya_jadwal-8
+"Halo admin, kapan libur semester dimulai ya?",tanya_jadwal,tanya_jadwal-8
+apakah jadwal kelas hari ini berubah?,tanya_jadwal,tanya_jadwal-9
+"Pak/Bu, apakah jadwal kelas hari ini berubah?",tanya_jadwal,tanya_jadwal-9
+"Permisi, mau tanya, apakah jadwal kelas hari ini berubah",tanya_jadwal,tanya_jadwal-9
+"Halo admin, apakah jadwal kelas hari ini berubah ya?",tanya_jadwal,tanya_jadwal-9
+kapan nilai UAS diumumkan?,tanya_nilai,tanya_nilai-0
+"Pak/Bu, kapan nilai UAS diumumkan?",tanya_nilai,tanya_nilai-0
+"Permisi, mau tanya, kapan nilai UAS diumumkan",tanya_nilai,tanya_nilai-0
+"Halo admin, kapan nilai UAS diumumkan ya?",tanya_nilai,tanya_nilai-0
+bagaimana cara melihat nilai semester?,tanya_nilai,tanya_nilai-1
+"Pak/Bu, bagaimana cara melihat nilai semester?",tanya_nilai,tanya_nilai-1
+"Permisi, mau tanya, bagaimana cara melihat nilai semester",tanya_nilai,tanya_nilai-1
+"Halo admin, bagaimana cara melihat nilai semester ya?",tanya_nilai,tanya_nilai-1
+nilai mata kuliah statistika belum keluar?,tanya_nilai,tanya_nilai-2
+"Pak/Bu, nilai mata kuliah statistika belum keluar?",tanya_nilai,tanya_nilai-2
+"Permisi, mau tanya, nilai mata kuliah statistika belum keluar",tanya_nilai,tanya_nilai-2
+"Halo admin, nilai mata kuliah statistika belum keluar ya?",tanya_nilai,tanya_nilai-2
+di mana mengecek IPK saya?,tanya_nilai,tanya_nilai-3
+"Pak/Bu, di mana mengecek IPK saya?",tanya_nilai,tanya_nilai-3
+"Permisi, mau tanya, di mana mengecek IPK saya",tanya_nilai,tanya_nilai-3
+"Halo admin, di mana mengecek IPK saya ya?",tanya_nilai,tanya_nilai-3
+apakah bisa mengajukan perbaikan nilai?,tanya_nilai,tanya_nilai-4
+"Pak/Bu, apakah bisa mengajukan perbaikan nilai?",tanya_nilai,tanya_nilai-4
+"Permisi, mau tanya, apakah bisa mengajukan perbaikan nilai",tanya_nilai,tanya_nilai-4
+"Halo admin, apakah bisa mengajukan perbaikan nilai ya?",tanya_nilai,tanya_nilai-4
+kenapa nilai UTS saya kosong?,tanya_nilai,tanya_nilai-5
+"Pak/Bu, kenapa nilai UTS saya kosong?",tanya_nilai,tanya_nilai-5
+"Permisi, mau tanya, kenapa nilai UTS saya kosong",tanya_nilai,tanya_nilai-5
+"Halo admin, kenapa nilai UTS saya kosong ya?",tanya_nilai,tanya_nilai-5
+berapa bobot nilai tugas dan ujian?,tanya_nilai,tanya_nilai-6
+"Pak/Bu, berapa bobot nilai tugas dan ujian?",tanya_nilai,tanya_nilai-6
+"Permisi, mau tanya, berapa bobot nilai tugas dan ujian",tanya_nilai,tanya_nilai-6
+"Halo admin, berapa bobot nilai tugas dan ujian ya?",tanya_nilai,tanya_nilai-6
+bagaimana cara mengunduh KHS?,tanya_nilai,tanya_nilai-7
+"Pak/Bu, bagaimana cara mengunduh KHS?",tanya_nilai,tanya_nilai-7
+"Permisi, mau tanya, bagaimana cara mengunduh KHS",tanya_nilai,tanya_nilai-7
+"Halo admin, bagaimana cara mengunduh KHS ya?",tanya_nilai,tanya_nilai-7
+apakah ada remedial untuk nilai D?,tanya_nilai,tanya_nilai-8
+"Pak/Bu, apakah ada remedial untuk nilai D?",tanya_nilai,tanya_nilai-8
+"Permisi, mau tanya, apakah ada remedial untuk nilai D",tanya_nilai,tanya_nilai-8
+"Halo admin, apakah ada remedial untuk nilai D ya?",tanya_nilai,tanya_nilai-8
+IP semester saya belum muncul di portal?,tanya_nilai,tanya_nilai-9
+"Pak/Bu, IP semester saya belum muncul di portal?",tanya_nilai,tanya_nilai-9
+"Permisi, mau tanya, IP semester saya belum muncul di portal",tanya_nilai,tanya_nilai-9
+"Halo admin, IP semester saya belum muncul di portal ya?",tanya_nilai,tanya_nilai-9
+kapan pengisian KRS dibuka?,tanya_krs,tanya_krs-0
+"Pak/Bu, kapan pengisian KRS dibuka?",tanya_krs,tanya_krs-0
+"Permisi, mau tanya, kapan pengisian KRS dibuka",tanya_krs,tanya_krs-0
+"Halo admin, kapan pengisian KRS dibuka ya?",tanya_krs,tanya_krs-0
+bagaimana cara mengisi KRS online?,tanya_krs,tanya_krs-1
+"Pak/Bu, bagaimana cara mengisi KRS online?",tanya_krs,tanya_krs-1
+"Permisi, mau tanya, bagaimana cara mengisi KRS online",tanya_krs,tanya_krs-1
+"Halo admin, bagaimana cara mengisi KRS online ya?",tanya_krs,tanya_krs-1
+berapa batas maksimal SKS semester ini?,tanya_krs,tanya_krs-2
+"Pak/Bu, berapa batas maksimal SKS semester ini?",tanya_krs,tanya_krs-2
+"Permisi, mau tanya, berapa batas maksimal SKS semester ini",tanya_krs,tanya_krs-2
+"Halo admin, berapa batas maksimal SKS semester ini ya?",tanya_krs,tanya_krs-2
+apakah bisa mengubah KRS setelah disetujui?,tanya_krs,tanya_krs-3
+"Pak/Bu, apakah bisa mengubah KRS setelah disetujui?",tanya_krs,tanya_krs-3
+"Permisi, mau tanya, apakah bisa mengubah KRS setelah disetujui",tanya_krs,tanya_krs-3
+"Halo admin, apakah bisa mengubah KRS setelah disetujui ya?",tanya_krs,tanya_krs-3
+mata kuliah pilihan tidak muncul saat isi KRS?,tanya_krs,tanya_krs-4
+"Pak/Bu, mata kuliah pilihan tidak muncul saat isi KRS?",tanya_krs,tanya_krs-4
+"Permisi, mau tanya, mata kuliah pilihan tidak muncul saat isi KRS",tanya_krs,tanya_krs-4
+"Halo admin, mata kuliah pilihan tidak muncul saat isi KRS ya?",tanya_krs,tanya_krs-4
+kapan batas akhir persetujuan KRS?,tanya_krs,tanya_krs-5
+"Pak/Bu, kapan batas akhir persetujuan KRS?",tanya_krs,tanya_krs-5
+"Permisi, mau tanya, kapan batas akhir persetujuan KRS",tanya_krs,tanya_krs-5
+"Halo admin, kapan batas akhir persetujuan KRS ya?",tanya_krs,tanya_krs-5
+bagaimana jika terlambat mengisi KRS?,tanya_krs,tanya_krs-6
+"Pak/Bu, bagaimana jika terlambat mengisi KRS?",tanya_krs,tanya_krs-6
+"Permisi, mau tanya, bagaimana jika terlambat mengisi KRS",tanya_krs,tanya_krs-6
+"Halo admin, bagaimana jika terlambat mengisi KRS ya?",tanya_krs,tanya_krs-6
+cara membatalkan mata kuliah di KRS?,tanya_krs,tanya_krs-7
+"Pak/Bu, cara membatalkan mata kuliah di KRS?",tanya_krs,tanya_krs-7
+"Permisi, mau tanya, cara membatalkan mata kuliah di KRS",tanya_krs,tanya_krs-7
+"Halo admin, cara membatalkan mata kuliah di KRS ya?",tanya_krs,tanya_krs-7
+kelas sudah penuh saat mengambil KRS?,tanya_krs,tanya_krs-8
+"Pak/Bu, kelas sudah penuh saat mengambil KRS?",tanya_krs,tanya_krs-8
+"Permisi, mau tanya, kelas sudah penuh saat mengambil KRS",tanya_krs,tanya_krs-8
+"Halo admin, kelas sudah penuh saat mengambil KRS ya?",tanya_krs,tanya_krs-8
+apakah KRS harus disetujui pembimbing akademik?,tanya_krs,tanya_krs-9
+"Pak/Bu, apakah KRS harus disetujui pembimbing akademik?",tanya_krs,tanya_krs-9
+"Permisi, mau tanya, apakah KRS harus disetujui pembimbing akademik",tanya_krs,tanya_krs-9
+"Halo admin, apakah KRS harus disetujui pembimbing akademik ya?",tanya_krs,tanya_krs-9
+apakah ada beasiswa untuk mahasiswa informatika?,tanya_beasiswa,tanya_beasiswa-0
+"Pak/Bu, apakah ada beasiswa untuk mahasiswa informatika?",tanya_beasiswa,tanya_beasiswa-0
+"Permisi, mau tanya, apakah ada beasiswa untuk mahasiswa informatika",tanya_beasiswa,tanya_beasiswa-0
+"Halo admin, apakah ada beasiswa untuk mahasiswa informatika ya?",tanya_beasiswa,tanya_beasiswa-0
+kapan pendaftaran beasiswa KIP dibuka?,tanya_beasiswa,tanya_beasiswa-1
+"Pak/Bu, kapan pendaftaran beasiswa KIP dibuka?",tanya_beasiswa,tanya_beasiswa-1
+"Permisi, mau tanya, kapan pendaftaran beasiswa KIP dibuka",tanya_beasiswa,tanya_beasiswa-1
+"Halo admin, kapan pendaftaran beasiswa KIP dibuka ya?",tanya_beasiswa,tanya_beasiswa-1
+apa syarat mendaftar beasiswa prestasi?,tanya_beasiswa,tanya_beasiswa-2
+"Pak/Bu, apa syarat mendaftar beasiswa prestasi?",tanya_beasiswa,tanya_beasiswa-2
+"Permisi, mau tanya, apa syarat mendaftar beasiswa prestasi",tanya_beasiswa,tanya_beasiswa-2
+"Halo admin, apa syarat mendaftar beasiswa prestasi ya?",tanya_beasiswa,tanya_beasiswa-2
+berapa minimal IPK untuk beasiswa?,tanya_beasiswa,tanya_beasiswa-3
+"Pak/Bu, berapa minimal IPK untuk beasiswa?",tanya_beasiswa,tanya_beasiswa-3
+"Permisi, mau tanya, berapa minimal IPK untuk beasiswa",tanya_beasiswa,tanya_beasiswa-3
+"Halo admin, berapa minimal IPK untuk beasiswa ya?",tanya_beasiswa,tanya_beasiswa-3
+di mana mengumpulkan berkas beasiswa?,tanya_beasiswa,tanya_beasiswa-4
+"Pak/Bu, di mana mengumpulkan berkas beasiswa?",tanya_beasiswa,tanya_beasiswa-4
+"Permisi, mau tanya, di mana mengumpulkan berkas beasiswa",tanya_beasiswa,tanya_beasiswa-4
+"Halo admin, di mana mengumpulkan berkas beasiswa ya?",tanya_beasiswa,tanya_beasiswa-4
+kapan pengumuman penerima beasiswa?,tanya_beasiswa,tanya_beasiswa-5
+"Pak/Bu, kapan pengumuman penerima beasiswa?",tanya_beasiswa,tanya_beasiswa-5
+"Permisi, mau tanya, kapan pengumuman penerima beasiswa",tanya_beasiswa,tanya_beasiswa-5
+"Halo admin, kapan pengumuman penerima beasiswa ya?",tanya_beasiswa,tanya_beasiswa-5
+apakah beasiswa bisa diperpanjang?,tanya_beasiswa,tanya_beasiswa-6
+"Pak/Bu, apakah beasiswa bisa diperpanjang?",tanya_beasiswa,tanya_beasiswa-6
+"Permisi, mau tanya, apakah beasiswa bisa diperpanjang",tanya_beasiswa,tanya_beasiswa-6
+"Halo admin, apakah beasiswa bisa diperpanjang ya?",tanya_beasiswa,tanya_beasiswa-6
+beasiswa apa saja yang tersedia tahun ini?,tanya_beasiswa,tanya_beasiswa-7
+"Pak/Bu, beasiswa apa saja yang tersedia tahun ini?",tanya_beasiswa,tanya_beasiswa-7
+"Permisi, mau tanya, beasiswa apa saja yang tersedia tahun ini",tanya_beasiswa,tanya_beasiswa-7
+"Halo admin, beasiswa apa saja yang tersedia tahun ini ya?",tanya_beasiswa,tanya_beasiswa-7
+bagaimana cara daftar beasiswa Bank Indonesia?,tanya_beasiswa,tanya_beasiswa-8
+"Pak/Bu, bagaimana cara daftar beasiswa Bank Indonesia?",tanya_beasiswa,tanya_beasiswa-8
+"Permisi, mau tanya, bagaimana cara daftar beasiswa Bank Indonesia",tanya_beasiswa,tanya_beasiswa-8
+"Halo admin, bagaimana cara daftar beasiswa Bank Indonesia ya?",tanya_beasiswa,tanya_beasiswa-8
+kapan dana beasiswa cair?,tanya_beasiswa,tanya_beasiswa-9
+"Pak/Bu, kapan dana beasiswa cair?",tanya_beasiswa,tanya_beasiswa-9
+"Permisi, mau tanya, kapan dana beasiswa cair",tanya_beasiswa,tanya_beasiswa-9
+"Halo admin, kapan dana beasiswa cair ya?",tanya_beasiswa,tanya_beasiswa-9
+siapa dosen pengampu mata kuliah NLP?,tanya_dosen,tanya_dosen-0
+"Pak/Bu, siapa dosen pengampu mata kuliah NLP?",tanya_dosen,tanya_dosen-0
+"Permisi, mau tanya, siapa dosen pengampu mata kuliah NLP",tanya_dosen,tanya_dosen-0
+"Halo admin, siapa dosen pengampu mata kuliah NLP ya?",tanya_dosen,tanya_dosen-0
+bagaimana cara menghubungi dosen pembimbing akademik?,tanya_dosen,tanya_dosen-1
+"Pak/Bu, bagaimana cara menghubungi dosen pembimbing akademik?",tanya_dosen,tanya_dosen-1
+"Permisi, mau tanya, bagaimana cara menghubungi dosen pembimbing akademik",tanya_dosen,tanya_dosen-1
+"Halo admin, bagaimana cara menghubungi dosen pembimbing akademik ya?",tanya_dosen,tanya_dosen-1
+kapan dosen pembimbing bisa ditemui?,tanya_dosen,tanya_dosen-2
+"Pak/Bu, kapan dosen pembimbing bisa ditemui?",tanya_dosen,tanya_dosen-2
+"Permisi, mau tanya, kapan dosen pembimbing bisa ditemui",tanya_dosen,tanya_dosen-2
+"Halo admin, kapan dosen pembimbing bisa ditemui ya?",tanya_dosen,tanya_dosen-2
+di mana ruang dosen informatika?,tanya_dosen,tanya_dosen-3
+"Pak/Bu, di mana ruang dosen informatika?",tanya_dosen,tanya_dosen-3
+"Permisi, mau tanya, di mana ruang dosen informatika",tanya_dosen,tanya_dosen-3
+"Halo admin, di mana ruang dosen informatika ya?",tanya_dosen,tanya_dosen-3
+siapa koordinator program studi informatika?,tanya_dosen,tanya_dosen-4
+"Pak/Bu, siapa koordinator program studi informatika?",tanya_dosen,tanya_dosen-4
+"Permisi, mau tanya, siapa koordinator program studi informatika",tanya_dosen,tanya_dosen-4
+"Halo admin, siapa koordinator program studi informatika ya?",tanya_dosen,tanya_dosen-4
+apakah dosen jaringan komputer hadir hari ini?,tanya_dosen,tanya_dosen-5
+"Pak/Bu, apakah dosen jaringan komputer hadir hari ini?",tanya_dosen,tanya_dosen-5
+"Permisi, mau tanya, apakah dosen jaringan komputer hadir hari ini",tanya_dosen,tanya_dosen-5
+"Halo admin, apakah dosen jaringan komputer hadir hari ini ya?",tanya_dosen,tanya_dosen-5
+boleh minta email dosen basis data?,tanya_dosen,tanya_dosen-6
+"Pak/Bu, boleh minta email dosen basis data?",tanya_dosen,tanya_dosen-6
+"Permisi, mau tanya, boleh minta email dosen basis data",tanya_dosen,tanya_dosen-6
+"Halo admin, boleh minta email dosen basis data ya?",tanya_dosen,tanya_dosen-6
+siapa dosen pembimbing skripsi saya?,tanya_dosen,tanya_dosen-7
+"Pak/Bu, siapa dosen pembimbing skripsi saya?",tanya_dosen,tanya_dosen-7
+"Permisi, mau tanya, siapa dosen pembimbing skripsi saya",tanya_dosen,tanya_dosen-7
+"Halo admin, siapa dosen pembimbing skripsi saya ya?",tanya_dosen,tanya_dosen-7
+dosen belum membalas pesan bimbingan?,tanya_dosen,tanya_dosen-8
+"Pak/Bu, dosen belum membalas pesan bimbingan?",tanya_dosen,tanya_dosen-8
+"Permisi, mau tanya, dosen belum membalas pesan bimbingan",tanya_dosen,tanya_dosen-8
+"Halo admin, dosen belum membalas pesan bimbingan ya?",tanya_dosen,tanya_dosen-8
+siapa dekan fakultas sains dan teknologi?,tanya_dosen,tanya_dosen-9
+"Pak/Bu, siapa dekan fakultas sains dan teknologi?",tanya_dosen,tanya_dosen-9
+"Permisi, mau tanya, siapa dekan fakultas sains dan teknologi",tanya_dosen,tanya_dosen-9
+"Halo admin, siapa dekan fakultas sains dan teknologi ya?",tanya_dosen,tanya_dosen-9
+bagaimana cara membuat surat keterangan aktif kuliah?,tanya_administrasi,tanya_administrasi-0
+"Pak/Bu, bagaimana cara membuat surat keterangan aktif kuliah?",tanya_administrasi,tanya_administrasi-0
+"Permisi, mau tanya, bagaimana cara membuat surat keterangan aktif kuliah",tanya_administrasi,tanya_administrasi-0
+"Halo admin, bagaimana cara membuat surat keterangan aktif kuliah ya?",tanya_administrasi,tanya_administrasi-0
+di mana membayar UKT semester ini?,tanya_administrasi,tanya_administrasi-1
+"Pak/Bu, di mana membayar UKT semester ini?",tanya_administrasi,tanya_administrasi-1
+"Permisi, mau tanya, di mana membayar UKT semester ini",tanya_administrasi,tanya_administrasi-1
+"Halo admin, di mana membayar UKT semester ini ya?",tanya_administrasi,tanya_administrasi-1
+apa syarat mengajukan cuti akademik?,tanya_administrasi,tanya_administrasi-2
+"Pak/Bu, apa syarat mengajukan cuti akademik?",tanya_administrasi,tanya_administrasi-2
+"Permisi, mau tanya, apa syarat mengajukan cuti akademik",tanya_administrasi,tanya_administrasi-2
+"Halo admin, apa syarat mengajukan cuti akademik ya?",tanya_administrasi,tanya_administrasi-2
+cara mengurus kartu tanda mahasiswa yang hilang?,tanya_administrasi,tanya_administrasi-3
+"Pak/Bu, cara mengurus kartu tanda mahasiswa yang hilang?",tanya_administrasi,tanya_administrasi-3
+"Permisi, mau tanya, cara mengurus kartu tanda mahasiswa yang hilang",tanya_administrasi,tanya_administrasi-3
+"Halo admin, cara mengurus kartu tanda mahasiswa yang hilang ya?",tanya_administrasi,tanya_administrasi-3
+berapa lama proses surat pengantar magang?,tanya_administrasi,tanya_administrasi-4
+"Pak/Bu, berapa lama proses surat pengantar magang?",tanya_administrasi,tanya_administrasi-4
+"Permisi, mau tanya, berapa lama proses surat pengantar magang",tanya_administrasi,tanya_administrasi-4
+"Halo admin, berapa lama proses surat pengantar magang ya?",tanya_administrasi,tanya_administrasi-4
+apakah ada layanan administrasi online?,tanya_administrasi,tanya_administrasi-5
+"Pak/Bu, apakah ada layanan administrasi online?",tanya_administrasi,tanya_administrasi-5
+"Permisi, mau tanya, apakah ada layanan administrasi online",tanya_administrasi,tanya_administrasi-5
+"Halo admin, apakah ada layanan administrasi online ya?",tanya_administrasi,tanya_administrasi-5
+bagaimana mengajukan keringanan UKT?,tanya_administrasi,tanya_administrasi-6
+"Pak/Bu, bagaimana mengajukan keringanan UKT?",tanya_administrasi,tanya_administrasi-6
+"Permisi, mau tanya, bagaimana mengajukan keringanan UKT",tanya_administrasi,tanya_administrasi-6
+"Halo admin, bagaimana mengajukan keringanan UKT ya?",tanya_administrasi,tanya_administrasi-6
+jam buka loket administrasi fakultas?,tanya_administrasi,tanya_administrasi-7
+"Pak/Bu, jam buka loket administrasi fakultas?",tanya_administrasi,tanya_administrasi-7
+"Permisi, mau tanya, jam buka loket administrasi fakultas",tanya_administrasi,tanya_administrasi-7
+"Halo admin, jam buka loket administrasi fakultas ya?",tanya_administrasi,tanya_administrasi-7
+syarat legalisir transkrip apa saja?,tanya_administrasi,tanya_administrasi-8
+"Pak/Bu, syarat legalisir transkrip apa saja?",tanya_administrasi,tanya_administrasi-8
+"Permisi, mau tanya, syarat legalisir transkrip apa saja",tanya_administrasi,tanya_administrasi-8
+"Halo admin, syarat legalisir transkrip apa saja ya?",tanya_administrasi,tanya_administrasi-8
+cara mengurus surat izin penelitian?,tanya_administrasi,tanya_administrasi-9
+"Pak/Bu, cara mengurus surat izin penelitian?",tanya_administrasi,tanya_administrasi-9
+"Permisi, mau tanya, cara mengurus surat izin penelitian",tanya_administrasi,tanya_administrasi-9
+"Halo admin, cara mengurus surat izin penelitian ya?",tanya_administrasi,tanya_administrasi-9
+di mana lokasi perpustakaan kampus?,tanya_lainnya,tanya_lainnya-0
+"Pak/Bu, di mana lokasi perpustakaan kampus?",tanya_lainnya,tanya_lainnya-0
+"Permisi, mau tanya, di mana lokasi perpustakaan kampus",tanya_lainnya,tanya_lainnya-0
+"Halo admin, di mana lokasi perpustakaan kampus ya?",tanya_lainnya,tanya_lainnya-0
+apakah wifi kampus bisa dipakai mahasiswa?,tanya_lainnya,tanya_lainnya-1
+"Pak/Bu, apakah wifi kampus bisa dipakai mahasiswa?",tanya_lainnya,tanya_lainnya-1
+"Permisi, mau tanya, apakah wifi kampus bisa dipakai mahasiswa",tanya_lainnya,tanya_lainnya-1
+"Halo admin, apakah wifi kampus bisa dipakai mahasiswa ya?",tanya_lainnya,tanya_lainnya-1
+bagaimana cara ikut organisasi himpunan?,tanya_lainnya,tanya_lainnya-2
+"Pak/Bu, bagaimana cara ikut organisasi himpunan?",tanya_lainnya,tanya_lainnya-2
+"Permisi, mau tanya, bagaimana cara ikut organisasi himpunan",tanya_lainnya,tanya_lainnya-2
+"Halo admin, bagaimana cara ikut organisasi himpunan ya?",tanya_lainnya,tanya_lainnya-2
+apakah ada kantin di fakultas?,tanya_lainnya,tanya_lainnya-3
+"Pak/Bu, apakah ada kantin di fakultas?",tanya_lainnya,tanya_lainnya-3
+"Permisi, mau tanya, apakah ada kantin di fakultas",tanya_lainnya,tanya_lainnya-3
+"Halo admin, apakah ada kantin di fakultas ya?",tanya_lainnya,tanya_lainnya-3
+di mana tempat parkir motor mahasiswa?,tanya_lainnya,tanya_lainnya-4
+"Pak/Bu, di mana tempat parkir motor mahasiswa?",tanya_lainnya,tanya_lainnya-4
+"Permisi, mau tanya, di mana tempat parkir motor mahasiswa",tanya_lainnya,tanya_lainnya-4
+"Halo admin, di mana tempat parkir motor mahasiswa ya?",tanya_lainnya,tanya_lainnya-4
+kapan acara dies natalis kampus?,tanya_lainnya,tanya_lainnya-5
+"Pak/Bu, kapan acara dies natalis kampus?",tanya_lainnya,tanya_lainnya-5
+"Permisi, mau tanya, kapan acara dies natalis kampus",tanya_lainnya,tanya_lainnya-5
+"Halo admin, kapan acara dies natalis kampus ya?",tanya_lainnya,tanya_lainnya-5
+apakah laboratorium komputer boleh dipinjam?,tanya_lainnya,tanya_lainnya-6
+"Pak/Bu, apakah laboratorium komputer boleh dipinjam?",tanya_lainnya,tanya_lainnya-6
+"Permisi, mau tanya, apakah laboratorium komputer boleh dipinjam",tanya_lainnya,tanya_lainnya-6
+"Halo admin, apakah laboratorium komputer boleh dipinjam ya?",tanya_lainnya,tanya_lainnya-6
+ada kegiatan UKM apa saja?,tanya_lainnya,tanya_lainnya-7
+"Pak/Bu, ada kegiatan UKM apa saja?",tanya_lainnya,tanya_lainnya-7
+"Permisi, mau tanya, ada kegiatan UKM apa saja",tanya_lainnya,tanya_lainnya-7
+"Halo admin, ada kegiatan UKM apa saja ya?",tanya_lainnya,tanya_lainnya-7
+di mana mushola atau tempat sembahyang?,tanya_lainnya,tanya_lainnya-8
+"Pak/Bu, di mana mushola atau tempat sembahyang?",tanya_lainnya,tanya_lainnya-8
+"Permisi, mau tanya, di mana mushola atau tempat sembahyang",tanya_lainnya,tanya_lainnya-8
+"Halo admin, di mana mushola atau tempat sembahyang ya?",tanya_lainnya,tanya_lainnya-8
+bagaimana cara melaporkan barang tertinggal?,tanya_lainnya,tanya_lainnya-9
+"Pak/Bu, bagaimana cara melaporkan barang tertinggal?",tanya_lainnya,tanya_lainnya-9
+"Permisi, mau tanya, bagaimana cara melaporkan barang tertinggal",tanya_lainnya,tanya_lainnya-9
+"Halo admin, bagaimana cara melaporkan barang tertinggal ya?",tanya_lainnya,tanya_lainnya-9

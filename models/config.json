@@ -1,0 +1,10 @@
+{
+ "seed": 42,
+ "model": {
+  "model": "svm",
+  "param": 0.1,
+  "val_f1": 1.0
+ },
+ "tfidf": "(1,2), min_df=2, max_df=0.95, sublinear",
+ "sklearn": "1.9.1"
+}

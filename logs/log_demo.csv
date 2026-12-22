@@ -1,0 +1,11 @@
+waktu,teks_anonim,intent,ms,koreksi,versi
+2026-12-22T08:50:42,kapan krsan dibuka,tanya_krs,15.42,,v2
+2026-12-22T08:50:42,syarat cuti apa aja,tanya_administrasi,2.4,,v2
+2026-12-22T08:50:42,dosen nlp siapa,tanya_dosen,5.14,,v2
+2026-12-22T08:50:42,nilai buat beasiswa,tanya_nilai,2.09,,v2
+2026-12-22T08:50:42,,ditolak,0,,v2
+2026-12-22T08:50:42,asdf qwer,ditolak,0,,v2
+2026-12-22T16:58:22,kapan ada gedung baru?,tanya_jadwal,155.33,,v2
+2026-12-22T16:59:05,kapan ada gedung baru?,tanya_jadwal,155.33,tanya_lainnya,v2
+2026-12-22T17:00:03,Kapan ada hari libur di tahun [x]?,tanya_jadwal,31.95,,v1
+2026-12-22T17:00:22,Kapan ada hari libur di tahun [x]?,tanya_jadwal,31.95,tanya_jadwal,v1
